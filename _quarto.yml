@@ -1,16 +1,13 @@
 project:
   type: website
 
-website:
-  title: "Grig Zim"
   description: "Filmmaker portfolio"
-  site-url: https://grig-movies.com   # update when you publish
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - href: films.qmd
-        text: Films
+      - href: works.qmd
+        text: works
       - href: about.qmd
         text: About
     right:

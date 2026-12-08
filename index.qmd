@@ -3,7 +3,7 @@ pagetitle: "Your Name: Filmmaker"
 page-layout: full
 listing:
   id: recent-films
-  contents: films
+  contents: works
   template: film-grid.ejs
   sort: "date desc"
   max-items: 4

@@ -1,8 +1,8 @@
 ---
-title: "Films"
+title: "works"
 page-layout: full
 listing:
-  contents: films
+  contents: works
   template: film-grid.ejs
   sort: "date desc"
   date-format: "YYYY"
