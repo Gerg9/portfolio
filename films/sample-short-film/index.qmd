@@ -1,0 +1,33 @@
+---
+title: "Sample Short Film"
+subtitle: "A two-line logline that sells the film."
+genre: Narrative
+role: Director
+runtime: 12 min
+year: 2026
+date: 2026-06-01
+categories: [Narrative, Director]
+image: still.svg
+---
+
+::: {.video-container}
+<iframe src="https://player.vimeo.com/video/76979871" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+:::
+
+## Synopsis
+
+A two- or three-sentence logline and synopsis of the film.
+
+## Credits
+
+| | |
+|---|---|
+| Director | Your Name |
+| Cinematography | Name |
+| Editor | Name |
+| Cast | Name, Name |
+: {.credits}
+
+## Screenings
+
+- Festival Name, 2026

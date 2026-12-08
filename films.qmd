@@ -1,0 +1,9 @@
+---
+title: "Films"
+page-layout: full
+listing:
+  contents: films
+  template: film-grid.ejs
+  sort: "date desc"
+  date-format: "YYYY"
+---

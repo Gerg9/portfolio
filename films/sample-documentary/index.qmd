@@ -1,0 +1,26 @@
+---
+title: "Sample Documentary"
+subtitle: "What the documentary is about, in one line."
+genre: Documentary
+role: Cinematographer
+runtime: 24 min
+year: 2025
+date: 2025-09-15
+categories: [Documentary, Cinematographer]
+image: still.svg
+---
+
+{{< video https://www.youtube.com/watch?v=aqz-KE-bpKQ >}}
+
+## Synopsis
+
+What the documentary is about, and your role on it.
+
+## Credits
+
+| | |
+|---|---|
+| Director | Name |
+| Cinematography | Your Name |
+| Editor | Name |
+: {.credits}

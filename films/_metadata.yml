@@ -1,0 +1,4 @@
+# Defaults applied to every film page in this folder
+template-partials:
+  - ../_partials/film/title-block.html
+toc: false

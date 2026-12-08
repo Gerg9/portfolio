@@ -1,0 +1,27 @@
+---
+title: "About"
+# image: headshot.jpg   # add your photo next to about.qmd and uncomment
+about:
+  template: trestles
+  links:
+    - icon: vimeo
+      text: Vimeo
+      href: https://vimeo.com/
+    - icon: instagram
+      text: Instagram
+      href: https://instagram.com/
+    - icon: envelope
+      text: Email
+      href: mailto:you@example.com
+---
+
+A short bio: who you are, what kinds of films you make, and what you're working on now.
+
+## Selected screenings & awards
+
+- **Festival Name**, Official Selection, 2026
+- **Award Name**, Best Short, 2025
+
+## Available for
+
+Directing, cinematography, and editing commissions.

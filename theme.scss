@@ -1,0 +1,243 @@
+/*-- scss:defaults --*/
+// Palette (cinematic near-black, single red "REC" accent)
+$bg:        #0e0e0e;
+$surface:   #131313;
+$surface-2: #171717;
+$line:      rgba(255, 255, 255, 0.1);
+$text:      #f2f2f2;
+$muted:     #a8a8a8;
+$dim:       #838383;
+$accent:    #f90313;
+
+$body-bg: $bg;
+$body-color: $text;
+$link-color: $text;
+$primary: $accent;
+$secondary: $muted;
+$border-color: $line;
+$border-radius: 0;
+$border-radius-sm: 0;
+$border-radius-lg: 0;
+
+$font-family-sans-serif: "Host Grotesk", "Inter Tight", system-ui, sans-serif;
+$headings-font-weight: 500;
+$font-weight-base: 400;
+$line-height-base: 1.5;
+
+$navbar-bg: $bg;
+$navbar-fg: $muted;
+$navbar-hl: $text;
+$footer-bg: $bg;
+$footer-fg: $dim;
+
+$code-color: $text;
+
+/*-- scss:rules --*/
+@import url("https://fonts.googleapis.com/css2?family=Host+Grotesk:wght@400;500;600&display=swap");
+
+body { -webkit-font-smoothing: antialiased; }
+
+h1, h2, h3, h1.display, span.display {
+  text-transform: uppercase;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+h2 { font-size: clamp(2rem, 4vw, 2.5rem); margin-top: 3rem; }
+h3 { font-size: 1.5rem; letter-spacing: -0.02em; }
+
+a { text-decoration: none; transition: color .2s ease, opacity .2s ease; }
+main.content p a, main.content li a { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: $line; }
+main.content p a:hover, main.content li a:hover { text-decoration-color: $accent; }
+
+// Small uppercase label used for eyebrows / meta keys
+.eyebrow {
+  display: block;
+  font-size: .75rem;
+  font-weight: 500;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: $dim;
+}
+
+// ---------- Navbar ----------
+.navbar {
+  border-bottom: 1px solid $line;
+  padding-top: .9rem; padding-bottom: .9rem;
+}
+.navbar-brand .navbar-title {
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
+  color: $text;
+}
+// Blinking "REC" light before the site name
+.navbar-brand .navbar-title::before {
+  content: "";
+  display: inline-block;
+  width: .55rem; height: .55rem;
+  margin-right: .55rem;
+  border-radius: 50%;
+  background: $accent;
+  vertical-align: .1em;
+  animation: rec-blink 1.6s steps(1) infinite;
+}
+@keyframes rec-blink { 50% { opacity: .15; } }
+@media (prefers-reduced-motion: reduce) { .navbar-brand .navbar-title::before { animation: none; } }
+
+.navbar .nav-link {
+  font-size: .8rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+}
+
+// ---------- Buttons ----------
+.btn-cta {
+  display: inline-flex; align-items: center; gap: .6rem;
+  padding: .85rem 1.6rem;
+  border-radius: 50px;
+  background: $text; color: $bg !important;
+  font-size: .85rem; font-weight: 500;
+  text-transform: uppercase; letter-spacing: .04em;
+  text-decoration: none !important;
+  transition: background .2s ease, color .2s ease;
+  margin: 0 .5rem .5rem 0;
+  &:hover { background: $accent; color: $text !important; }
+}
+.btn-ghost {
+  @extend .btn-cta;
+  background: transparent; color: $text !important;
+  border: 1px solid $line;
+  &:hover { background: $text; color: $bg !important; }
+}
+
+// ---------- Home hero ----------
+.hero {
+  padding: clamp(4rem, 12vh, 9rem) 0 3rem;
+  border-bottom: 1px solid $line;
+  margin-bottom: 3rem;
+}
+.hero-meta > p {
+  display: flex; margin: 0; flex-wrap: wrap; justify-content: space-between; gap: 1rem;
+  margin-bottom: 2.5rem;
+}
+.hero h1 {
+  font-size: clamp(3.5rem, 11vw, 9rem);
+  letter-spacing: -0.06em;
+  line-height: .9;
+  margin: 0 0 2rem;
+}
+.hero-lead {
+  display: block;
+  max-width: 34rem;
+  font-size: 1.25rem; line-height: 1.4;
+  color: $muted;
+  margin-bottom: 2rem;
+}
+
+// Section header row: big title left, link right
+.section-head {
+  display: flex; justify-content: space-between; align-items: end; gap: 1rem;
+  border-bottom: 1px solid $line;
+  padding-bottom: 1rem; margin: 4rem 0 0;
+  h2 { margin: 0; padding: 0; border-bottom: 0; }
+}
+
+// ---------- Film grid (custom listing) ----------
+.film-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+  gap: 2.5rem 1.5rem;
+  margin-top: 2rem;
+  counter-reset: film;
+}
+.film-card {
+  display: block; color: $text !important; text-decoration: none !important;
+  counter-increment: film;
+}
+.film-card .frame {
+  position: relative; overflow: hidden;
+  aspect-ratio: 16 / 9;
+  background: $surface;
+  border: 1px solid $line;
+  img { width: 100%; height: 100%; object-fit: cover; display: block;
+        transition: transform .6s cubic-bezier(.2,.7,.2,1), filter .4s ease; filter: grayscale(.35); }
+  // Camera-viewfinder corner marks
+  &::before, &::after {
+    content: ""; position: absolute; width: 18px; height: 18px; z-index: 1;
+    border: 1px solid rgba(255,255,255,.7); opacity: 0; transition: opacity .3s ease;
+  }
+  &::before { top: 10px; left: 10px; border-right: 0; border-bottom: 0; }
+  &::after  { bottom: 10px; right: 10px; border-left: 0; border-top: 0; }
+}
+.film-card:hover .frame {
+  img { transform: scale(1.04); filter: grayscale(0); }
+  &::before, &::after { opacity: 1; }
+}
+.film-card .rec {
+  position: absolute; top: 12px; right: 14px; z-index: 1;
+  font-size: .7rem; font-weight: 600; letter-spacing: .08em;
+  opacity: 0; transition: opacity .3s ease;
+  &::before { content: "● "; color: $accent; }
+}
+.film-card:hover .rec { opacity: 1; }
+.film-card .info {
+  display: grid; grid-template-columns: auto 1fr auto; align-items: baseline; gap: .9rem;
+  padding-top: .9rem;
+}
+.film-card .num::before { content: "[ " counter(film, decimal-leading-zero) " ]"; }
+.film-card .num, .film-card .year { font-size: .8rem; color: $dim; font-variant-numeric: tabular-nums; }
+.film-card .title {
+  font-size: 1.35rem; font-weight: 500; text-transform: uppercase; letter-spacing: -0.03em; line-height: 1.1;
+}
+.film-card .sub { grid-column: 2 / 4; font-size: .85rem; color: $muted; margin-top: -.5rem; }
+
+// ---------- Film page ----------
+.film-header { padding: 2.5rem 0 2rem; border-bottom: 1px solid $line; margin-bottom: 2rem; }
+.film-header .back { font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; color: $muted; }
+.film-header .back:hover { color: $accent; }
+.film-header h1 {
+  font-size: clamp(3rem, 9vw, 6.5rem); letter-spacing: -0.06em; line-height: .9; margin: 2rem 0 1rem;
+}
+.film-header .logline { font-size: 1.2rem; color: $muted; max-width: 40rem; margin: 0; }
+.film-meta {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 1.25rem;
+  margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid $line;
+  .value { display: block; margin-top: .35rem; font-size: 1rem; }
+}
+
+.video-container {
+  position: relative; aspect-ratio: 16 / 9; margin: 0 0 2.5rem;
+  background: $surface; border: 1px solid $line;
+  iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+}
+.quarto-video { border: 1px solid $line; margin-bottom: 2.5rem; }
+
+table.credits {
+  width: 100%; border-top: 1px solid $line;
+  thead { display: none; }
+  td { padding: .8rem 0; border-bottom: 1px solid $line; border-top: 0; background: transparent; }
+  td:first-child { color: $dim; font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; width: 40%; }
+}
+
+// ---------- About ----------
+.quarto-about-trestles, .quarto-about-jolla {
+  .about-image { border-radius: 0 !important; filter: grayscale(.3); }
+  .about-link {
+    border-radius: 50px !important; border-color: $line !important; color: $text !important;
+    text-transform: uppercase; font-size: .75rem; letter-spacing: .06em;
+    &:hover { border-color: $accent !important; color: $accent !important; }
+  }
+}
+
+// ---------- Contact CTA + footer ----------
+.cta-block {
+  margin: 6rem 0 2rem; padding: 4rem 0; text-align: center;
+  border-top: 1px solid $line; border-bottom: 1px solid $line;
+  .display { font-size: clamp(2.5rem, 8vw, 6rem); letter-spacing: -0.06em; line-height: .9; margin: 1rem 0 2rem; font-weight: 500; }
+  .exif { margin-top: 2rem; font-size: .75rem; color: $dim; letter-spacing: .1em; font-variant-numeric: tabular-nums; }
+}
+.nav-footer { border-top: 1px solid $line; font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; }
+
+// Remove default listing chrome we don't use
+.quarto-listing-category-title { text-transform: uppercase; }

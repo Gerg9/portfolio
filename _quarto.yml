@@ -1,0 +1,31 @@
+project:
+  type: website
+
+website:
+  title: "Grig Zim"
+  description: "Filmmaker portfolio"
+  site-url: https://grig-movies.com   # update when you publish
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: films.qmd
+        text: Films
+      - href: about.qmd
+        text: About
+    right:
+      - icon: vimeo
+        href: https://vimeo.com/
+      - icon: instagram
+        href: https://instagram.com/
+      - icon: envelope
+        href: mailto:you@example.com
+  page-footer:
+    left: "© 2026 Grig Zim"
+    right: "[you@example.com](mailto:you@example.com)"
+
+format:
+  html:
+    theme: [darkly, theme.scss]
+    css: styles.css
+    toc: false

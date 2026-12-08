@@ -1,0 +1,18 @@
+```{=html}
+<div class="film-grid">
+<% for (const item of items) { %>
+<a class="film-card" href="<%- item.path %>">
+<div class="frame">
+<% if (item.image) { %><img src="<%- item.image %>" alt="<%= item.title %>" loading="lazy"><% } %>
+<span class="rec">REC</span>
+</div>
+<div class="info">
+<span class="num"></span>
+<span class="title"><%= item.title %></span>
+<span class="year"><%= item.date %></span>
+<% if (item.subtitle) { %><span class="sub"><%= item.subtitle %></span><% } %>
+</div>
+</a>
+<% } %>
+</div>
+```

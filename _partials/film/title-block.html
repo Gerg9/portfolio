@@ -1,0 +1,24 @@
+<header class="film-header">
+  <a class="back" href="../../films.html">← All films</a>
+  <h1 class="title">$title$</h1>
+$if(subtitle)$
+  <p class="logline">$subtitle$</p>
+$endif$
+  <div class="film-meta">
+$if(role)$
+    <div><span class="eyebrow">Role</span><span class="value">$role$</span></div>
+$endif$
+$if(genre)$
+    <div><span class="eyebrow">Genre</span><span class="value">$genre$</span></div>
+$endif$
+$if(runtime)$
+    <div><span class="eyebrow">Runtime</span><span class="value">$runtime$</span></div>
+$endif$
+$if(client)$
+    <div><span class="eyebrow">Client</span><span class="value">$client$</span></div>
+$endif$
+$if(year)$
+    <div><span class="eyebrow">Year</span><span class="value">$year$</span></div>
+$endif$
+  </div>
+</header>

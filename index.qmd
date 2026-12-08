@@ -1,0 +1,43 @@
+---
+pagetitle: "Your Name: Filmmaker"
+page-layout: full
+listing:
+  id: recent-films
+  contents: films
+  template: film-grid.ejs
+  sort: "date desc"
+  max-items: 4
+  date-format: "YYYY"
+---
+
+::: {.hero}
+::: {.hero-meta}
+[Director · Cinematographer · Editor]{.eyebrow}
+[Est. 2019]{.eyebrow}
+[Based in Your City]{.eyebrow}
+:::
+
+# Cinematic<br>Stories {.display}
+
+[I make short films and documentaries about _[one line on what your work is about]_.]{.hero-lead}
+
+[Watch the work →](films.qmd){.btn-cta} [Get in touch](mailto:you@example.com){.btn-ghost}
+:::
+
+::: {.section-head}
+## Featured work
+[All films →](films.qmd){.eyebrow}
+:::
+
+::: {#recent-films}
+:::
+
+::: {.cta-block}
+[Have a story to tell?]{.eyebrow}
+
+[Let's make<br>it real]{.display}
+
+[Get in touch](mailto:you@example.com){.btn-cta}
+
+[A 185 · 1/50 · ISO 800 · F 2.8 · 24 FPS]{.exif}
+:::
