@@ -1,0 +1,93 @@
+[
+  {
+    "objectID": "films.html",
+    "href": "films.html",
+    "title": "Films",
+    "section": "",
+    "text": "REC\n\n\n\nSample Short Film\n2026\nA two-line logline that sells the film.\n\n\n\n\n\n\nREC\n\n\n\nSample Documentary\n2025\nWhat the documentary is about, in one line.\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "CinematicStories",
+    "section": "",
+    "text": "Director · Cinematographer · Editor Est. 2019 Based in Your City\n\n\n\nI make short films and documentaries about [one line on what your work is about].\nWatch the work → Get in touch"
+  },
+  {
+    "objectID": "index.html#featured-work",
+    "href": "index.html#featured-work",
+    "title": "CinematicStories",
+    "section": "Featured work",
+    "text": "Featured work\nAll films →"
+  },
+  {
+    "objectID": "films/sample-documentary/index.html",
+    "href": "films/sample-documentary/index.html",
+    "title": "Sample Documentary",
+    "section": "",
+    "text": "← All films\n  \n  What the documentary is about, in one line.\n  \n    RoleCinematographer\n    GenreDocumentary\n    Runtime24 min\n    Year2025"
+  },
+  {
+    "objectID": "films/sample-documentary/index.html#synopsis",
+    "href": "films/sample-documentary/index.html#synopsis",
+    "title": "Sample Documentary",
+    "section": "Synopsis",
+    "text": "Synopsis\nWhat the documentary is about, and your role on it."
+  },
+  {
+    "objectID": "films/sample-documentary/index.html#credits",
+    "href": "films/sample-documentary/index.html#credits",
+    "title": "Sample Documentary",
+    "section": "Credits",
+    "text": "Credits\n\n\n\nDirector\nName\n\n\nCinematography\nYour Name\n\n\nEditor\nName"
+  },
+  {
+    "objectID": "films/sample-short-film/index.html",
+    "href": "films/sample-short-film/index.html",
+    "title": "Sample Short Film",
+    "section": "",
+    "text": "← All films\n  \n  A two-line logline that sells the film.\n  \n    RoleDirector\n    GenreNarrative\n    Runtime12 min\n    Year2026"
+  },
+  {
+    "objectID": "films/sample-short-film/index.html#synopsis",
+    "href": "films/sample-short-film/index.html#synopsis",
+    "title": "Sample Short Film",
+    "section": "Synopsis",
+    "text": "Synopsis\nA two- or three-sentence logline and synopsis of the film."
+  },
+  {
+    "objectID": "films/sample-short-film/index.html#credits",
+    "href": "films/sample-short-film/index.html#credits",
+    "title": "Sample Short Film",
+    "section": "Credits",
+    "text": "Credits\n\n\n\nDirector\nYour Name\n\n\nCinematography\nName\n\n\nEditor\nName\n\n\nCast\nName, Name"
+  },
+  {
+    "objectID": "films/sample-short-film/index.html#screenings",
+    "href": "films/sample-short-film/index.html#screenings",
+    "title": "Sample Short Film",
+    "section": "Screenings",
+    "text": "Screenings\n\nFestival Name, 2026"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "A short bio: who you are, what kinds of films you make, and what you’re working on now."
+  },
+  {
+    "objectID": "about.html#selected-screenings-awards",
+    "href": "about.html#selected-screenings-awards",
+    "title": "About",
+    "section": "Selected screenings & awards",
+    "text": "Selected screenings & awards\n\nFestival Name, Official Selection, 2026\nAward Name, Best Short, 2025"
+  },
+  {
+    "objectID": "about.html#available-for",
+    "href": "about.html#available-for",
+    "title": "About",
+    "section": "Available for",
+    "text": "Available for\nDirecting, cinematography, and editing commissions."
+  }
+]
